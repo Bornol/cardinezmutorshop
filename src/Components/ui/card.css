@@ -1,0 +1,77 @@
+/* Grid Setup */
+.card-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.motor-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    transition: transform 0.3s;
+}
+
+/* Siguradong may sukat itong lalagyan ng image */
+.img-container {
+    width: 100%;
+    height: 250px; /* Forced Height para laging visible */
+    position: relative;
+    background-color: #f8f8f8; /* Background color kung sakaling naglo-load pa */
+}
+
+.motor-part-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover; /* Pinupuno ang box */
+    display: block !important;
+}
+
+/* Sale Tag Style */
+.sale-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff4d4d; /* Red para agaw-atensyon */
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 0.7rem;
+    font-weight: 900;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.cart-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #fff;
+    padding: 4px 8px;
+    font-size: 0.6rem;
+    font-weight: 700;
+    border-radius: 2px;
+    border: 1px solid #ddd;
+}
+
+.card-details {
+    padding: 15px;
+}
+
+.cat-label {
+    color: #ff4d4d;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.item-name {
+    margin: 5px 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.item-price {
+    font-size: 1.2rem;
+    font-weight: 900;
+}
